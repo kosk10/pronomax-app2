@@ -1,0 +1,14 @@
+Pronomax - Site de pronostics football
+
+Fichiers :
+- index.html     : site public (pronostics)
+- connexion.html : page de connexion
+- admin.html     : espace administrateur (ajout/modification des matchs, scores, logos)
+- style.css, common.js, admin.js, logos.js : fichiers partages (gardez-les dans le meme dossier)
+
+Utilisation : ouvrez index.html, puis "Espace admin".
+Identifiant : admin   Mot de passe : 1234
+Pour les changer, modifiez USER et PASS au debut du script de connexion.html.
+
+Les donnees sont enregistrees dans le navigateur utilise. Pour un vrai site multi-visiteurs,
+hebergez les fichiers et ajoutez une base de donnees et une authentification cote serveur.

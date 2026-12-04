@@ -1,0 +1,12 @@
+PRONOMAX - PROJET ANDROID (Android Studio & GitHub Actions APK)
+================================================================
+
+OPTION 1 : Compilation automatique sur GitHub (sans Android Studio)
+1. Décompressez pronomax-android.zip et envoyez le contenu dans un dépôt GitHub.
+2. Ouvrez l'onglet "Actions" de votre dépôt GitHub (workflow "Build Pronomax APK").
+3. Téléchargez l'artefact "pronomax-apk" contenant app-debug.apk prêt à installer.
+
+OPTION 2 : Compilation locale avec Android Studio
+1. Décompressez pronomax-android.zip.
+2. Ouvrez le dossier pronomax-android dans Android Studio.
+3. Cliquez sur Build > Build Bundle(s) / APK(s) > Build APK(s).
